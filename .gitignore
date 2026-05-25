@@ -1,0 +1,21 @@
+# Python bytecode cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Local database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Environment variables
+.env
+.venv
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
